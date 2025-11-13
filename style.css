@@ -1,0 +1,253 @@
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+ }  
+ .ancho{
+  width: 1200px;
+  margin: auto;
+  border: 1px red solid;
+ } 
+ .margen {
+  padding: 15px;
+ }
+ .centrar {
+  text-align: center;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.contpadre1 { /*para el contenedor de redes*/
+  margin: auto;
+  width: 1200px;
+  border-bottom: 1px gray solid;
+}
+.cont1 a { /*favebook/x/linkedin*/
+  display: inline-block;
+  width: 100px;
+  font-size: 12px;
+  margin-right: 10px;
+  color: gray;
+  text-decoration: none;
+}
+.cont2 { /*numero telefonico*/
+  display: inline-block;
+  width: 315px;
+  color: black;
+  font-size: 20px;
+  margin-left: 540px;
+}
+.contpadre2 {
+  width: 1200px;
+  margin: auto;
+
+}
+.logo {
+  width: 100px;
+  display: inline-block;
+  font-size: 30px;
+  vertical-align: middle;
+  color: rgb(88, 210, 226);
+  margin-right: 500px;
+}
+
+/*contenedor 3 junto a la class padre2*/
+.cont3 a {
+  width: 50px;
+  display: inline-block;
+  font-size: 12px;
+  text-decoration: none;
+  margin-right: 10px;
+  vertical-align: middle;
+  color: #404040;
+}
+.cont3 a:nth-child(4){
+  width: 150px;
+}
+.cont3 a:last-child {
+  width: 100px;
+  color: white;
+  background-color: rgb(111, 230, 190);
+  border-radius: 30px;
+  padding: 10px 10px 10px 10px;
+  width: 120px;
+  margin-right: 0px;
+}
+.cont3 a:nth-child(2) {
+  background-color: rgb(88, 210, 226);
+  padding: 10px 0px 10px 10px;
+  width: 50px;
+  color: white;
+}
+/*padre3*/
+.contpadre3 {
+  width: 1200px;
+  margin: auto;
+  background-image: url(imagenes/foto1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 400px;
+}
+h1 {  
+  color: rgb(111, 230, 190);
+  text-align: center;
+  width: 500px;
+  margin: auto;
+  font-weight: lighter;
+  font-size: 40px;
+}
+.cont4 {
+  color: white;
+  text-align: center;
+  width: 680px;
+  margin: auto;
+  padding-top: 10px;
+  font-size: 18px;
+}
+.cont5 {
+  width: 600px;
+  margin: auto;
+}
+.cont5 a{
+  width: 200px;
+  display: inline-block;
+  margin: auto;
+  text-align: center;
+  background-color: white;
+  padding: 10px;
+  border-radius: 30px;
+  margin-left: 80px;
+  text-decoration: none;
+  color: #404040;
+  font-size: 14px;
+}
+.cont5 a:last-child {
+  margin-left: 5px;
+  background-color: #70c6d7;
+  color: white;
+}
+/*padre4 siguiente*/
+.contpadre4 {
+  width: 1200px;
+  margin: auto;
+  background-color: white;
+  
+}
+h2 {
+  text-align: center;
+  color: white;
+}
+.contpadre4 {
+  width: 1200px;
+  margin: auto;
+  background-color: white;
+  text-align: center;
+}
+
+.cont6 {
+  background-color: #68b4ff;
+  display: inline-flex;           /* se mantienen en línea */
+  flex-direction: column;         /* apila título, texto y botón */
+  justify-content: space-between; /* botón abajo */
+  width: 350px;
+  height: 350px;
+  border: 1px solid #70c6d7;
+  vertical-align: top;
+  margin-right: 70px;
+  padding: 30px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+}
+.cont7 {
+  background-color: #70c6d7;
+  display: inline-flex;           /* se mantienen en línea */
+  flex-direction: column;         /* apila título, texto y botón */
+  justify-content: space-between; /* botón abajo */
+  width: 350px;
+  height: 350px;
+  border: 1px solid #70c6d7;
+  vertical-align: top;
+  margin-right: 70px;
+  padding: 30px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+}
+.cont8 {
+  background-color: rgb(111, 230, 190);
+  display: inline-flex;           /* se mantienen en línea */
+  flex-direction: column;         /* apila título, texto y botón */
+  justify-content: space-between; /* botón abajo */
+  width: 350px;
+  height: 350px;
+  border: 1px solid rgb(111, 230, 190);
+  vertical-align: top;
+  margin-right: 70px;
+  padding: 30px;
+  box-sizing: border-box;
+  text-align: center;
+  color: white;
+}
+
+
+
+.cont8 { margin-right: 0; } /* sin espacio extra en el último */
+
+.cont6 a, .cont7 a, .cont8 a {
+  background-color: white;
+  color: #404040;
+  text-decoration: none;
+  padding: 10px;
+  width: 100px;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+/*padre5*/
+.contpadre5 {
+  width: 1200px;
+  margin: auto;
+  text-align: left;
+}
+.unah {
+  color: black;
+  text-align: left;
+}
+.parra4{
+  text-align: left;
+}
+.cont9 {
+  width: 500px;
+  display: inline-block;
+  vertical-align: top;
+  padding: 50px;
+  margin-right: 95px;
+  
+}
+.cont9 a{
+  background-color: #68b4ff;
+  padding: 10px 15px 10px 15px;
+  border-radius: 30px;
+  color: white;
+  text-decoration: none;
+}
+.img2 {
+  width: 600px;
+  display: inline-block;
+
+}
+.img2 img{
+  width: 600px;
+}
+/*mi nombre*/
+.nom {
+  width: 1200px;
+  margin: auto;
+  background-color: #68b4ff;
+}
+h3 {
+  text-align: center;
+  padding: 20px;
+  display: inline-block;
+  vertical-align: middle;
+}
